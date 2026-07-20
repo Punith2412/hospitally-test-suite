@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hemotrix - On Demand Blood Donation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    
+</head>
+
+<body>
+ {%include "header.html"%}
+<section class="hero" id="home">
+    <h2>Fresh Blood. Faster Response. Saved Lives.</h2>
+    <p>On-demand emergency blood donation platform connecting verified donors with patients in critical need.</p>
+    <button class="btn btn-primary"><a style="text-decoration: none; color:  rgb(178, 0, 0);" href="/request_blood">Request Blood</a></button>
+    <button class="btn btn-secondary"><a  style="text-decoration: none; color: azure;"  href="/doner">Become a Donor</a></button>
+</section>
+
+
+<section id="about" style="padding-top: 100px;">
+    <h3>About Hemotrix</h3>
+
+    <div style="display: flex; gap: 30px;">
+
+        <div>
+            <h4>Who We Are</h4> <br>
+
+            <p style="text-align: left;">
+                Hemotrix is a technology-driven emergency blood coordination platform built to ensure that no patient suffers due to blood unavailability during critical medical situations. We connect verified volunteer donors with hospitals and patients in real time, enabling fresh blood collection exactly when it is needed.
+
+                In life-threatening emergencies such as surgeries, trauma cases, childbirth complications, cancer treatments, and organ transplants, timely access to compatible blood can mean the difference between life and death. Hemotrix exists to bridge this gap.
+            </p> <br><br><br><br><br><br>
+
+             <h4>The Problem We Are Solving</h4>
+
+            <h5>The Problem</h5> <br>
+
+<p style="text-align: left;">
+    Despite advancements in healthcare, blood shortages remain a serious global challenge. 
+    Traditional blood banks depend heavily on stored blood units, which:
+</p> <br>
+
+<ul style="text-align: left;">
+    <li>Have limited shelf life.</li>
+    <li>May expire due to uneven demand.</li>
+    <li>Require high storage and maintenance costs.</li>
+    <li>Cannot always meet sudden emergency demand.</li>
+</ul>
+<br>
+<p style="text-align: left;">
+    In many situations, hospitals struggle to find specific blood groups at the right time. 
+    Meanwhile, healthy potential donors are willing to help but lack a structured system to connect them to urgent needs.
+</p>
+
+<p style="text-align: left;">
+    Hemotrix transforms this outdated model into a real-time, community-powered solution.
+</p>
+
+        </div>
+
+        <img src="{{url_for('static',filename='company.jpeg')}}" 
+             style="width: 700px; height: auto;">
+    </div>
+</section>
+
+
+<section>
+    <h3>How It Works</h3>
+    <div class="features">
+        <div class="feature-box">
+            <h4>1. Donor Registration</h4>
+            <p>Volunteers enroll and verify their blood group, eligibility, and availability.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>2. Emergency Request</h4>
+            <p>Hospitals raise urgent blood requests specifying required blood group.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>3. Smart Matching</h4>
+            <p>Nearby compatible donors are instantly notified through our system.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>4. Fresh Collection</h4>
+            <p>Selected donor visits hospital for safe and immediate blood donation.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h3>Why Choose Hemotrix?</h3>
+    <div class="features">
+        <div class="feature-box">
+            <h4>Reduced Wastage</h4>
+            <p>Fresh blood collected only when required, minimizing expiry loss.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>Fast Emergency Response</h4>
+            <p>Location-based matching ensures quicker support during surgeries.</p>
+        </div>
+
+        <div class="feature-box">
+            <h4>Verified Donors</h4>
+            <p>Secure, screened, and eligible volunteers ready to save lives.</p>
+        </div>
+    </div>
+</section>
+
+<section id="blood" style="padding-top: 100px;">
+    <h3>blood types needed </h3>
+    <div class="features">
+       <div  style="display: flex; gap: 50px;">
+         <div> <span>A+</span> 
+       <a href="blood#Apositive"> <img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+       <div> <span>A-</span> 
+        <a href="blood#Anegative"><img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+       <div> <span>B+</span> 
+       <a href="blood#Bpositive"> <img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+        <div> <span>B-</span> 
+        <a href="blood#Bnegative"><img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+        <div> <span>AB+</span> 
+       <a href="blood#ABpositive"> <img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+        <div> <span>AB-</span> 
+       <a href="blood#ABnegative"> <img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+       <div> <span>O+</span> 
+       <a href="blood#Opositive"> <img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_img.png')}}" alt="blood"> </a>
+        </div>
+        <div> <span>O-</span> 
+      <a href="blood#Onegative"><img style="width: 60px; height: auto;" src="{{url_for('static',filename='blood_rare.png')}}" alt="blood"> </a>
+        </div> 
+       </div>
+</section>
+
+
+<section class="cta">
+    <h2>Be Someone’s Lifeline Today</h2>
+    <p>Join Hemotrix and become part of a life-saving emergency donor network.</p>
+    <button class="btn btn-primary">Register Now</button>
+</section>
+
+<footer>
+    <p>© 2026 Hemotrix. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

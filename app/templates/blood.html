@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Types | Hemotrix</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 80px 60px;
+            padding-top: 120px;
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #b30000;
+        }
+
+        .content-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            max-width: 1000px;
+        }
+
+        .blood-title {
+            font-size: 42px;
+            font-weight: bold;
+            color: white;
+            background: #b30000;
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .stat-box {
+            margin-top: 25px;
+            padding: 15px;
+            background: #ffe5e5;
+            border-left: 5px solid #b30000;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width:768px){
+            section{
+                padding: 40px 20px;
+            }
+            .content-card{
+                padding: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+{%include "header.html"%}
+
+<!-- A+ -->
+<section id="Apositive" >
+    <div class="content-card">
+        <div class="blood-title">A+</div>
+        <p>A+ is one of the most common blood types and plays a critical role in medical treatments.</p>
+        <p><strong>Can Receive From:</strong> A+, A-, O+, O-</p>
+        <p><strong>Can Donate To:</strong> A+, AB+</p>
+        <p>Widely used in surgeries, trauma care, and cancer treatments.</p>
+        <div class="stat-box">Currently 18 patients registered require A+ blood.</div>
+    </div>
+</section>
+
+<!-- B+ -->
+<section id="Bpositive">
+    <div class="content-card">
+        <div class="blood-title">B+</div>
+        <p>B+ blood is essential for patients with B and AB positive blood types.</p>
+        <p><strong>Can Receive From:</strong> B+, B-, O+, O-</p>
+        <p><strong>Can Donate To:</strong> B+, AB+</p>
+        <p>Often needed for surgical procedures and chronic illness management.</p>
+        <div class="stat-box">Currently 12 patients registered require B+ blood.</div>
+    </div>
+</section>
+
+<!-- O+ -->
+<section id="Opositive">
+    <div class="content-card">
+        <div class="blood-title">O+</div>
+        <p>O+ is the most common blood type and heavily used in emergency situations.</p>
+        <p><strong>Can Receive From:</strong> O+, O-</p>
+        <p><strong>Can Donate To:</strong> A+, B+, AB+, O+</p>
+        <p>Critical for trauma and accident cases.</p>
+        <div class="stat-box">Currently 25 patients registered require O+ blood.</div>
+    </div>
+</section>
+
+<!-- AB+ -->
+<section id="ABpositive">
+    <div class="content-card">
+        <div class="blood-title">AB+</div>
+        <p>AB+ is known as the universal recipient blood type.</p>
+        <p><strong>Can Receive From:</strong> All blood types</p>
+        <p><strong>Can Donate To:</strong> AB+</p>
+        <p>Important for complex surgeries and plasma treatments.</p>
+        <div class="stat-box">Currently 7 patients registered require AB+ blood.</div>
+    </div>
+</section>
+
+<!-- A- -->
+<section id="Anegative">
+    <div class="content-card">
+        <div class="blood-title">A-</div>
+        <p>A- is a rarer blood type and highly valuable in emergencies.</p>
+        <p><strong>Can Receive From:</strong> A-, O-</p>
+        <p><strong>Can Donate To:</strong> A+, A-, AB+, AB-</p>
+        <div class="stat-box">Currently 6 patients registered require A- blood.</div>
+    </div>
+</section>
+
+<!-- B- -->
+<section id="Bnegative">
+    <div class="content-card">
+        <div class="blood-title">B-</div>
+        <p>B- is less common and vital for negative blood group patients.</p>
+        <p><strong>Can Receive From:</strong> B-, O-</p>
+        <p><strong>Can Donate To:</strong> B+, B-, AB+, AB-</p>
+        <div class="stat-box">Currently 5 patients registered require B- blood.</div>
+    </div>
+</section>
+
+<!-- O- -->
+<section id="Onegative">
+    <div class="content-card">
+        <div class="blood-title">O-</div>
+        <p>O- is known as the universal donor and is crucial in life-threatening emergencies.</p>
+        <p><strong>Can Receive From:</strong> O- only</p>
+        <p><strong>Can Donate To:</strong> All blood types</p>
+        <div class="stat-box">Currently 14 patients registered require O- blood.</div>
+    </div>
+</section>
+
+<!-- AB- -->
+<section id="ABnegative">
+    <div class="content-card">
+        <div class="blood-title">AB-</div>
+        <p>AB- is the rarest blood type and extremely important in specialized treatments.</p>
+        <p><strong>Can Receive From:</strong> A-, B-, AB-, O-</p>
+        <p><strong>Can Donate To:</strong> AB+, AB-</p>
+        <div class="stat-box">Currently 3 patients registered require AB- blood.</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Hemotrix | Blood Awareness & Emergency Platform
+</footer>
+
+</body>
+</html>
